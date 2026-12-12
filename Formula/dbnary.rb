@@ -1,4 +1,4 @@
-# Generated with JReleaser 1.2.0 at 2026-12-11T22:26:33.423372553Z
+# Generated with JReleaser 1.2.0 at 2026-12-12T15:11:38.206561769Z
 class Dbnary < Formula
   desc "Dbnary is an effort to provide multilingual lexical data extracted from wiktionary.
     The extracted data is made available as LLOD (Linguistic Linked Open Data). This data set has
@@ -7,9 +7,9 @@ class Dbnary < Formula
     generated pages. The extracted data is made available on the
     https://kaiko.getalp.org/about-dbnary/ website."
   homepage "https://kaiko.getalp.org/about-dbnary/dbnary-commands"
-  url "https://github.com/serasset/dbnary/releases/download/v3.3.5/dbnary-commands-3.3.5.zip"
-  version "3.3.5"
-  sha256 "ed5115ae48e403583a3099ce717a580d29f53dc8497064d141c9e90d07b075da"
+  url "https://github.com/serasset/dbnary/releases/download/v3.3.6/dbnary-commands-3.3.6.zip"
+  version "3.3.6"
+  sha256 "18c7d2a05c22498d014824ff2fa77485e74919570f8415376d8e7d626fd62c14"
   license "MIT License"
 
   depends_on "openjdk@25"
@@ -21,6 +21,6 @@ class Dbnary < Formula
 
   test do
     output = shell_output("#{bin}/dbnary --version")
-    assert_match "3.3.5", output
+    assert_match "3.3.6", output
   end
 end
